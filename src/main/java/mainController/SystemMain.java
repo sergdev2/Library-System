@@ -111,7 +111,7 @@ public class SystemMain {
                                             case 4:
                                                 System.out.println("-----------------------------------------------");
                                                 System.out.println("Back to Admin Menu selected.");
-                                                // Call functionality to go back to the admin menu
+                                            // Call functionality to go back to the admin menu
                                             default:
                                                 System.out.println("Invalid option. Please try again.");
                                         }
@@ -176,8 +176,8 @@ public class SystemMain {
                                         default:
                                             System.out.println("Invalid option. Please try again.");
                                     }
-                                    break;                    
-                    case 3:
+                                    break;
+                                case 3:
                                     System.out.println("View Reports selected.");
                                     System.out.println("-----------------------------------------------");
                                     // Call view reports functionality
@@ -244,11 +244,9 @@ public class SystemMain {
                         // Login failed
                         System.out.println("Make sure you are registered as a clerk or an administrator and try again.");
                     }
-            break;
-        
+                    break;
 
-
-    case 2:
+                case 2:
                     System.out.println("Exiting the system. Goodbye!");
                     return; // Exit the program
                 default:
@@ -258,4 +256,5 @@ public class SystemMain {
         }
 
     }
+    
 }
